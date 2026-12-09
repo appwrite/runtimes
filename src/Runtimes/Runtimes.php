@@ -124,6 +124,7 @@ class Runtimes
         $dotnet->addVersion('7.0', 'mcr.microsoft.com/dotnet/sdk:7.0.410-alpine3.19', 'openruntimes/dotnet:'.$this->version.'-7.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8], true); // Deprecated since May 14, 2024
         $dotnet->addVersion('8.0', 'mcr.microsoft.com/dotnet/sdk:8.0.402-alpine3.19', 'openruntimes/dotnet:'.$this->version.'-8.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $dotnet->addVersion('10', 'mcr.microsoft.com/dotnet/sdk:10.0.102-alpine3.23', 'openruntimes/dotnet:'.$this->version.'-10', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
+        $dotnet->addVersion('11', 'mcr.microsoft.com/dotnet/sdk:11.0.101-alpine3.24', 'openruntimes/dotnet:'.$this->version.'-11', [System::X86, System::ARM64]);
         $this->runtimes['dotnet'] = $dotnet;
 
         $java = new Runtime('java', 'Java', 'bash helpers/server.sh');
