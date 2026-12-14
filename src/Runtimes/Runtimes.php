@@ -135,6 +135,7 @@ class Runtimes
         $java->addVersion('21.0', 'eclipse-temurin:21-jdk-jammy', 'openruntimes/java:'.$this->version.'-21.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $java->addVersion('22', 'eclipse-temurin:22-jdk-jammy', 'openruntimes/java:'.$this->version.'-22', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $java->addVersion('25', 'eclipse-temurin:25-jdk-jammy', 'openruntimes/java:'.$this->version.'-25', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
+        $java->addVersion('27', 'eclipse-temurin:27-jdk-alpine', 'openruntimes/java:'.$this->version.'-27', [System::X86, System::ARM64]);
         $this->runtimes['java'] = $java;
 
         $swift = new Runtime('swift', 'Swift', 'bash helpers/server.sh');
@@ -151,6 +152,7 @@ class Runtimes
         $kotlin->addVersion('1.9', 'eclipse-temurin:19-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-1.9', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $kotlin->addVersion('2.0', 'eclipse-temurin:22-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-2.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $kotlin->addVersion('2.3', 'eclipse-temurin:25-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-2.3', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
+        $kotlin->addVersion('2.5', 'eclipse-temurin:25-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-2.5', [System::X86, System::ARM64]);
         $this->runtimes['kotlin'] = $kotlin;
 
         $cpp = new Runtime('cpp', 'C++', 'bash helpers/server.sh');
