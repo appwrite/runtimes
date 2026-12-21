@@ -125,6 +125,7 @@ class Runtimes
         $dotnet->addVersion('7.0', 'mcr.microsoft.com/dotnet/sdk:7.0.410-alpine3.19', 'openruntimes/dotnet:'.$this->version.'-7.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8], true); // Deprecated since May 14, 2024
         $dotnet->addVersion('8.0', 'mcr.microsoft.com/dotnet/sdk:8.0.402-alpine3.19', 'openruntimes/dotnet:'.$this->version.'-8.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $dotnet->addVersion('10', 'mcr.microsoft.com/dotnet/sdk:10.0.102-alpine3.23', 'openruntimes/dotnet:'.$this->version.'-10', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
+        $dotnet->addVersion('11', 'mcr.microsoft.com/dotnet/sdk:11.0.101-alpine3.24', 'openruntimes/dotnet:'.$this->version.'-11', [System::X86, System::ARM64]);
         $this->runtimes['dotnet'] = $dotnet;
 
         $java = new Runtime('java', 'Java', 'bash helpers/server.sh');
@@ -135,6 +136,7 @@ class Runtimes
         $java->addVersion('21.0', 'eclipse-temurin:21-jdk-jammy', 'openruntimes/java:'.$this->version.'-21.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $java->addVersion('22', 'eclipse-temurin:22-jdk-jammy', 'openruntimes/java:'.$this->version.'-22', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $java->addVersion('25', 'eclipse-temurin:25-jdk-jammy', 'openruntimes/java:'.$this->version.'-25', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
+        $java->addVersion('27', 'eclipse-temurin:27-jdk-alpine', 'openruntimes/java:'.$this->version.'-27', [System::X86, System::ARM64]);
         $this->runtimes['java'] = $java;
 
         $swift = new Runtime('swift', 'Swift', 'bash helpers/server.sh');
@@ -151,6 +153,7 @@ class Runtimes
         $kotlin->addVersion('1.9', 'eclipse-temurin:19-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-1.9', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $kotlin->addVersion('2.0', 'eclipse-temurin:22-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-2.0', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
         $kotlin->addVersion('2.3', 'eclipse-temurin:25-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-2.3', [System::X86, System::ARM64, System::ARMV7, System::ARMV8]);
+        $kotlin->addVersion('2.5', 'eclipse-temurin:25-jdk-alpine', 'openruntimes/kotlin:'.$this->version.'-2.5', [System::X86, System::ARM64]);
         $this->runtimes['kotlin'] = $kotlin;
 
         $cpp = new Runtime('cpp', 'C++', 'bash helpers/server.sh');
